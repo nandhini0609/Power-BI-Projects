@@ -5,7 +5,7 @@ This workspace contains Power BI dashboard work built from practice analyses. Th
 ## Included Visuals
 ### Netflix Dashboard Analysis
 
-![Netflix Dashboard](Netflix%20Dashboard%20Analysis.png)
+![Netflix Dashboard](Netflix%20Dashboard.png)
 
 This dashboard provides comprehensive insights into Netflix content, including:
 - **Total Content Metrics**: 6.24k total titles, 4.265k movies, and 1.969k TV shows
